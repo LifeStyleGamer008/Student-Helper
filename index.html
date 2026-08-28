@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ToolNest - free online calculators and useful tools.">
+  <title>ToolNest — Free Online Tools</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><img src="logo.svg" alt="ToolNest"></a>
+    <a class="nav-link" href="#tools">Tools</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">100% free • no signup</p>
+      <h1>Simple tools for everyday life.</h1>
+      <p class="hero-copy">Calculate, convert and check things instantly — right in your browser.</p>
+      <input id="search" class="search" type="search" placeholder="Search a tool…" aria-label="Search tools">
+    </div>
+  </section>
+
+  <section id="tools" class="wrap tools-section">
+    <div class="section-head">
+      <h2>Popular tools</h2>
+      <span id="toolCount"></span>
+    </div>
+
+    <div id="toolGrid" class="grid">
+      <a class="card" data-name="age calculator" href="age-calculator.html"><div class="icon">🎂</div><h3>Age Calculator</h3><p>Find your exact age from your date of birth.</p></a>
+      <a class="card" data-name="percentage calculator" href="percentage-calculator.html"><div class="icon">％</div><h3>Percentage Calculator</h3><p>Calculate percentages, increases and decreases.</p></a>
+      <a class="card" data-name="gst calculator" href="gst-calculator.html"><div class="icon">₹</div><h3>GST Calculator</h3><p>Add GST to an amount and see the total.</p></a>
+      <a class="card" data-name="emi calculator" href="emi-calculator.html"><div class="icon">💰</div><h3>EMI Calculator</h3><p>Calculate monthly loan EMI and total interest.</p></a>
+      <a class="card" data-name="discount calculator" href="discount-calculator.html"><div class="icon">🏷️</div><h3>Discount Calculator</h3><p>Find sale price and total savings.</p></a>
+      <a class="card" data-name="attendance calculator" href="attendance-calculator.html"><div class="icon">🎓</div><h3>Attendance Calculator</h3><p>Check attendance and classes needed for a target.</p></a>
+      <a class="card" data-name="cgpa calculator" href="cgpa-calculator.html"><div class="icon">📚</div><h3>CGPA Calculator</h3><p>Calculate credit-weighted CGPA from grade points.</p></a>
+      <a class="card" data-name="unit converter" href="unit-converter.html"><div class="icon">🔄</div><h3>Unit Converter</h3><p>Convert length, weight and temperature units.</p></a>
+      <a class="card" data-name="qr code generator" href="qr-generator.html"><div class="icon">▦</div><h3>QR Code Generator</h3><p>Create a QR code from text or a URL.</p></a>
+    </div>
+    <p id="empty" class="empty" hidden>No matching tool found.</p>
+  </section>
+</main>
+
+<footer><div class="wrap footer"><span>© 2026 ToolNest</span><span>Free tools • Simple • Fast</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
